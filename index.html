@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="مخطط رمضان 1448: خطة ختمة محسوبة لك، 30 قصة لليالي رمضان، تحدٍّ يومي. PDF للطباعة والهاتف.">
+<meta property="og:title" content="مخطط رمضان 1448">
+<meta property="og:image" content="img/cover.jpg">
+<title>مخطط رمضان 1448</title>
+<meta name="claude:search" content="Arabic right-to-left sales page for a printable Ramadan planner. Visitors answer a two-question quiz (khatma goal and reading time) to see their matching planner and price, browse real page previews, and read the FAQ. Night-blue and gold design like the planner itself, landing page with quiz.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and warm (a Ramadan night)
+   IDEA the planner itself: night-blue cover with gold lanterns, its real pages as the proof
+   PICTURE a fanned stack of the real planner pages (cover, night story, day page)
+   COLOUR night #0f1d3d, gold #e2b955, paper #fbf7ee, ink #14213f
+   TYPE El Messiri display + Tajawal text
+   LAYOUT laptop: copy on the right, page stack on the left; phone: copy, stack, button */
+:root{color-scheme:light;--night:#0f1d3d;--night2:#16295a;--gold:#e2b955;--gold2:#c9993a;--paper:#fbf7ee;--ink:#14213f;--soft:#5b6680;--line:#e7dcc3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Tajawal,system-ui,sans-serif;overflow-x:clip;direction:rtl}
+h1,h2,h3{font-family:"El Messiri",Tajawal,serif;line-height:1.2;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:radial-gradient(ellipse at 30% 40%,#21407f 0%,var(--night) 60%);color:#f4ead2;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.2rem);position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:clamp(20px,4vw,48px)}
+.brand{font-family:"El Messiri";font-size:20px;color:var(--gold)}
+.top a{font-size:15px;text-decoration:none;border:1px solid #e2b95566;padding:6px 14px;border-radius:99px;white-space:nowrap}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,56px);color:#fff;letter-spacing:-.01em}
+.hero h1 span{color:var(--gold)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:#d9cfb6;margin:18px 0 26px;max-width:34em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--gold);color:var(--night);font:700 18px Tajawal;padding:15px 30px;border-radius:14px;text-decoration:none;border:0;cursor:pointer;min-height:52px;box-shadow:0 6px 0 var(--gold2)}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(3px);box-shadow:0 3px 0 var(--gold2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;font-size:15px;color:#e8dcbc}
+.chips b{color:var(--gold);font-size:19px;margin-left:4px}
+.count{margin-top:18px;font-size:15px;color:#bfb497}
+.count b{color:#fff}
+.stack{position:relative;height:clamp(360px,42vw,520px)}
+.stack img{position:absolute;width:56%;border-radius:8px;box-shadow:0 18px 40px #0008;border:1px solid #ffffff22}
+.stack .a{right:4%;top:6%;transform:rotate(4deg);z-index:3}
+.stack .b{right:30%;top:2%;transform:rotate(-5deg);z-index:2}
+.stack .c{right:44%;top:16%;transform:rotate(-12deg);z-index:1;opacity:.9}
+.lant{position:absolute;top:0;left:6%;width:46px;opacity:.9}
+.sec h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:10px}
+.sub{color:var(--soft);margin:0 0 28px;max-width:40em}
+.quiz{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(20px,3vw,40px)}
+.q{margin-bottom:22px}
+.q h3{font-size:21px;margin-bottom:12px}
+.q h3 small{font:500 14px Tajawal;color:var(--soft);margin-right:8px}
+.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opt{border:2px solid var(--line);background:var(--paper);border-radius:14px;padding:12px 10px;text-align:center;cursor:pointer;font:500 15px Tajawal;color:var(--ink);min-height:74px}
+.opt b{display:block;font:700 22px "El Messiri";color:var(--night)}
+.opt[aria-pressed=true]{border-color:var(--gold2);background:#fff6df;box-shadow:inset 0 0 0 1px var(--gold2)}
+.opt:focus-visible{outline:3px solid #2f5bd3;outline-offset:2px}
+.res{background:var(--night);color:#efe5cb;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.res img{width:42%;align-self:center;border-radius:6px;box-shadow:0 10px 24px #0007}
+.res h3{color:#fff;font-size:22px;text-align:center}
+.plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.plan div{background:#ffffff10;border-radius:10px;padding:8px 4px;font-size:13px;line-height:1.3}
+.plan b{display:block;font:700 22px "El Messiri";color:var(--gold)}
+.price{text-align:center;font-size:15px}
+.price b{font:700 34px "El Messiri";color:#fff}
+.price s{color:#a99f86;margin-right:6px}
+.res .btn{width:100%}
+.safe{font-size:13px;text-align:center;color:#bfb497}
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.gal figure{flex:0 0 min(270px,72vw);margin:0;scroll-snap-align:start}
+.gal img{width:100%;border-radius:8px;border:1px solid var(--line);box-shadow:0 8px 20px #14213f1f;display:block}
+.gal figcaption{font-size:15px;margin-top:10px}
+.gal figcaption b{display:block;font-family:"El Messiri";font-size:18px}
+.galnav{display:flex;gap:8px;margin-bottom:14px}
+.galnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;cursor:pointer;color:var(--ink)}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.why div{border-top:3px solid var(--gold);padding-top:14px}
+.why h3{font-size:20px;margin-bottom:6px}
+.why p{margin:0;color:var(--soft);font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.steps div::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--night);color:var(--gold);font:700 18px "El Messiri";margin-bottom:8px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font:700 18px Tajawal;cursor:pointer}
+.faq p{margin:8px 0 0;color:var(--soft)}
+.end{background:var(--night);color:#efe5cb;text-align:center}
+.end h2{color:#fff;font-size:clamp(28px,3.6vw,42px);margin-bottom:12px}
+.foot{font-size:14px;color:#a99f86;margin-top:30px}
+.note{font-size:13px;color:#a99f86}
+@media(max-width:880px){.hgrid,.quiz{grid-template-columns:minmax(0,1fr)}.why{grid-template-columns:repeat(2,minmax(0,1fr))}.stack{height:clamp(320px,80vw,460px)}}
+@media(max-width:600px){.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.steps,.why{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:34px}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div class="top"><span class="brand">مخطط رمضان 1448</span><a href="#quiz">اختر مخططك</a></div>
+    <div class="hgrid">
+      <div>
+        <h1>هذا الرمضان، <span>أكمل ختمتك</span> حتى آخر ليلة</h1>
+        <p class="lead">مخطط من 75 صفحة يرافقك كل يوم: خطة ختمة محسوبة صفحة بصفحة حسب هدفك، وقصة كل ليلة مع عبرتها، وتحدٍّ صغير كل يوم. تطبعه أو تكتب عليه من هاتفك.</p>
+        <a class="btn" href="#quiz">اختر مخططك في 20 ثانية ←</a>
+        <div class="chips"><span><b>30</b>قصة لليالي رمضان</span><span><b>30</b>تحدياً يومياً</span><span><b>✓</b>كل دعاء بمصدره</span></div>
+        <div class="count" id="count"></div>
+      </div>
+      <div class="stack">
+        <img class="c" src="img/day.jpg" alt="صفحة اليوم في المخطط">
+        <img class="b" src="img/night.jpg" alt="صفحة الليلة: قصة آدم عليه السلام">
+        <img class="a" src="img/cover.jpg" alt="غلاف مخطط رمضان">
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band sec" id="quiz">
+  <div class="wrap">
+    <h2>مخططك محسوب لك أنت</h2>
+    <p class="sub">سؤالان فقط، ونحسب لك كم صفحة تقرأ كل يوم وبعد كل صلاة، من اليوم الأول حتى الختمة.</p>
+    <div class="quiz">
+      <div>
+        <div class="q"><h3>1. كم ختمة تريد في رمضان؟</h3>
+          <div class="opts" id="goal">
+            <button class="opt" data-v="1" aria-pressed="true"><b>1</b>ختمة</button>
+            <button class="opt" data-v="2" aria-pressed="false"><b>2</b>ختمتان</button>
+            <button class="opt" data-v="3" aria-pressed="false"><b>3</b>ختمات</button>
+            <button class="opt" data-v="4" aria-pressed="false"><b>4</b>ختمات</button>
+          </div></div>
+        <div class="q"><h3>2. متى تقرأ؟</h3>
+          <div class="opts two" id="style">
+            <button class="opt" data-v="p" aria-pressed="true"><b>بعد كل صلاة</b>خمس جلسات قصيرة</button>
+            <button class="opt" data-v="d" aria-pressed="false"><b>صباحاً ومساءً</b>جلستان أطول</button>
+          </div></div>
+        <p class="note">كل النسخ فيها نفس المحتوى: 30 قصة، 30 تحدياً، مراجعة أسبوعية، العشر الأواخر، زكاة الفطر والعيد. الفرق فقط في خطة القراءة.</p>
+      </div>
+      <div class="res" aria-live="polite">
+        <img src="img/cover.jpg" alt="">
+        <h3 id="rname">مخطط ختمة واحدة · بعد كل صلاة</h3>
+        <div class="plan"><div><b id="rpd">20</b>صفحة يومياً</div><div><b id="rpp">4</b><span id="rpl">بعد كل صلاة</span></div><div><b id="rtot">604</b>صفحة في الشهر</div></div>
+        <div class="price"><b>$7.20</b><s>$12</s><br>خصم 40% حتى 15 يناير بالكود <b style="font:700 16px Tajawal;color:var(--gold)">RAMADAN40</b></div>
+        <a class="btn" id="buy" href="#">احصل على مخططي الآن</a>
+        <div class="safe">دفع آمن (بطاقة أو PayPal) · يصلك الملف على بريدك فور الدفع</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" style="background:#f3ecdc">
+  <div class="wrap">
+    <h2>شاهد ما بداخله</h2>
+    <p class="sub">صفحات حقيقية من المخطط، كما ستطبعها.</p>
+    <div class="galnav"><button id="gp" aria-label="السابق">→</button><button id="gn" aria-label="التالي">←</button></div>
+    <div class="gal" id="gal">
+      <figure><img src="img/night.jpg" alt=""><figcaption><b>قصة كل ليلة</b>30 قصة من القرآن والسيرة، مع العبرة وسؤال للتأمل. اقرأها مع أولادك قبل النوم.</figcaption></figure>
+      <figure><img src="img/day.jpg" alt=""><figcaption><b>صفحة اليوم</b>الصلوات، ورد القراءة، الأذكار، الصيام، آية اليوم ودعاء اليوم.</figcaption></figure>
+      <figure><img src="img/khatma.jpg" alt=""><figcaption><b>خطة الختمة</b>الصفحات محسوبة لكل يوم حتى الختمة، ومتابعة الأجزاء.</figcaption></figure>
+      <figure><img src="img/challenge.jpg" alt=""><figcaption><b>تحدّي 30 يوماً</b>عمل صغير كل يوم يقدر عليه الجميع، رجالاً ونساءً.</figcaption></figure>
+      <figure><img src="img/intention.jpg" alt=""><figcaption><b>النية والأهداف</b>تكتبها قبل اليوم الأول، وترجع إليها عندما يضعف الحماس.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <h2>لماذا هذا المخطط؟</h2>
+    <p class="sub">مخططات رمضان كثيرة. هذا ما لا تجده في غيره.</p>
+    <div class="why">
+      <div><h3>قصة لكل ليلة</h3><p>من آدم إلى آخر رمضان للنبي صلى الله عليه وسلم، مكتوبة بهدوء ومصادرها مذكورة.</p></div>
+      <div><h3>مصادر صحيحة</h3><p>الآيات بالرسم العثماني، وكل دعاء وحديث معه مصدره من الكتب المعتمدة.</p></div>
+      <div><h3>ختمة محسوبة</h3><p>لا تحتاج أن تحسب شيئاً: صفحات كل يوم وكل صلاة مكتوبة أمامك.</p></div>
+      <div><h3>للطباعة وللهاتف</h3><p>اطبعه A4، أو اكتب عليه في تطبيق مجاني مثل Xodo على الهاتف أو التابلت.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" style="background:#f3ecdc">
+  <div class="wrap">
+    <h2>كيف تحصل عليه؟</h2>
+    <div class="steps" style="margin-top:20px">
+      <div><h3>اختر مخططك</h3><p>أجب عن السؤالين أعلاه.</p></div>
+      <div><h3>ادفع بأمان</h3><p>بالبطاقة أو PayPal، في أقل من دقيقة.</p></div>
+      <div><h3>حمّله فوراً</h3><p>يصلك رابط التحميل على بريدك، وتبدأ من الليلة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec faq">
+  <div class="wrap" style="max-width:820px">
+    <h2>أسئلة شائعة</h2>
+    <details><summary>هل هو كتاب ورقي؟</summary><p>لا، هو ملف PDF تحمّله فوراً بعد الدفع، وتطبعه في البيت أو المكتبة، أو تكتب عليه من الهاتف.</p></details>
+    <details><summary>هل يصلح لأي بلد ولأي تاريخ بداية؟</summary><p>نعم. الأيام مرقّمة من 1 إلى 30 مع خانة للتاريخ، فيصلح أينما كنت مهما كان يوم الرؤية.</p></details>
+    <details><summary>اخترت ختمة واحدة وأريد أن أزيد؟</summary><p>اختر النسخة التي تناسبك الآن. وإن أردت تغييرها راسلنا ونرسل لك النسخة الأخرى.</p></details>
+    <details><summary>هل يمكن أن يستعمله كل أفراد العائلة؟</summary><p>نعم، اطبع نسخة لكل فرد في بيتك.</p></details>
+    <details><summary>كيف أكتب عليه من الهاتف؟</summary><p>افتح الملف في تطبيق مجاني مثل Xodo أو Adobe Acrobat Reader، واختر أداة الكتابة أو القلم.</p></details>
+  </div>
+</section>
+
+<section class="band end">
+  <div class="wrap">
+    <h2>رمضان يقترب… ابدأ مستعداً</h2>
+    <p style="margin:0 0 24px">اختر مخططك الآن، واطبعه قبل الليلة الأولى.</p>
+    <a class="btn" href="#quiz">اختر مخططك ←</a>
+    <div class="foot">© مخطط رمضان 1448 · الدفع عبر Payhip</div>
+  </div>
+</section>
+
+<script>
+{
+const ar=n=>String(n);
+const names={1:'ختمة واحدة',2:'ختمتان',3:'3 ختمات',4:'4 ختمات'};
+const st={goal:'1',style:'p'};
+const codes={'1p':'3KkPO','1d':'319qr','2p':'9FECc','2d':'oECxZ','3p':'kXSHM','3d':'mkuno','4p':'z4VDQ','4d':'bRNGP'};
+const links={};for(const k in codes)links[k]='https://payhip.com/buy?link='+codes[k];
+function pick(groupId,key){
+  const g=document.getElementById(groupId);
+  g.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;
+    g.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
+    st[key]=b.dataset.v;render();});
+}
+function render(){
+  const g=+st.goal,tot=604*g,pd=Math.round(tot/30),parts=st.style==='p'?5:2;
+  document.getElementById('rname').textContent='مخطط '+names[g]+' · '+(st.style==='p'?'بعد كل صلاة':'صباحاً ومساءً');
+  document.getElementById('rpd').textContent=ar(pd);
+  document.getElementById('rpp').textContent=ar(Math.round(pd/parts));
+  document.getElementById('rpl').textContent=st.style==='p'?'بعد كل صلاة':'كل جلسة';
+  document.getElementById('rtot').textContent=ar(tot);
+  document.getElementById('buy').href=links[st.goal+st.style]||'#';
+}
+pick('goal','goal');pick('style','style');render();
+const start=new Date(2027,1,8),now=new Date();now.setHours(0,0,0,0);
+const days=Math.round((start-now)/864e5);
+if(days>0)document.getElementById('count').innerHTML='يبدأ رمضان بعد نحو <b>'+days+'</b> يوماً (حسب الرؤية)';
+const gal=document.getElementById('gal');
+const step=d=>gal.scrollBy({left:d*(gal.firstElementChild.offsetWidth+18),behavior:'smooth'});
+document.getElementById('gn').onclick=()=>step(-1);document.getElementById('gp').onclick=()=>step(1);
+gal.tabIndex=0;gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);});
+}
+</script>
+
+</body>
+</html>
