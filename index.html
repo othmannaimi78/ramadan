@@ -36,8 +36,11 @@ a{color:inherit}
 .btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(3px);box-shadow:0 3px 0 var(--gold2)}
 .chips{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;font-size:15px;color:#e8dcbc}
 .chips b{color:var(--gold);font-size:19px;margin-left:4px}
-.count{margin-top:18px;font-size:15px;color:#bfb497}
-.count b{color:#fff}
+.count{margin-top:22px;font-size:15px;color:#bfb497}
+.count .t{display:flex;gap:8px;margin-bottom:8px}
+.count .t div{background:#ffffff12;border:1px solid #e2b95544;border-radius:12px;min-width:64px;padding:8px 6px;text-align:center;line-height:1.2}
+.count .t b{display:block;font:700 28px "El Messiri";color:#fff;font-variant-numeric:tabular-nums}
+.count .t span{font-size:12px;color:#d9cfb6}
 .stack{position:relative;height:clamp(360px,42vw,520px)}
 .stack img{position:absolute;width:56%;border-radius:8px;box-shadow:0 18px 40px #0008;border:1px solid #ffffff22}
 .stack .a{right:4%;top:6%;transform:rotate(4deg);z-index:3}
@@ -229,9 +232,11 @@ function render(){
   document.getElementById('buy').href=links[st.goal+st.style]||'#';
 }
 pick('goal','goal');pick('style','style');render();
-const start=new Date(2027,1,8),now=new Date();now.setHours(0,0,0,0);
-const days=Math.round((start-now)/864e5);
-if(days>0)document.getElementById('count').innerHTML='يبدأ رمضان بعد نحو <b>'+days+'</b> يوماً (حسب الرؤية)';
+const start=new Date(2027,1,8),cEl=document.getElementById('count');
+function tick(){const ms=start-new Date();if(ms<=0){cEl.textContent='رمضان مبارك 🌙';return;}
+const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
+cEl.innerHTML='<div class="t"><div><b>'+d+'</b><span>يوم</span></div><div><b>'+h+'</b><span>ساعة</span></div><div><b>'+m+'</b><span>دقيقة</span></div><div><b>'+s+'</b><span>ثانية</span></div></div>على رمضان (حسب الرؤية)';}
+tick();setInterval(tick,1000);
 const gal=document.getElementById('gal');
 const step=d=>gal.scrollBy({left:d*(gal.firstElementChild.offsetWidth+18),behavior:'smooth'});
 document.getElementById('gn').onclick=()=>step(-1);document.getElementById('gp').onclick=()=>step(1);
