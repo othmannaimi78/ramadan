@@ -37,6 +37,7 @@ a{color:inherit}
 .chips{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;font-size:15px;color:#e8dcbc}
 .chips b{color:var(--gold);font-size:19px;margin-left:4px}
 .count{margin-top:22px;font-size:15px;color:#bfb497}
+.count .h{font:700 19px Tajawal;color:var(--gold);margin-bottom:10px}
 .count .t{display:flex;gap:8px;margin-bottom:8px}
 .count .t div{background:#ffffff12;border:1px solid #e2b95544;border-radius:12px;min-width:64px;padding:8px 6px;text-align:center;line-height:1.2}
 .count .t b{display:block;font:700 28px "El Messiri";color:#fff;font-variant-numeric:tabular-nums}
@@ -235,7 +236,7 @@ pick('goal','goal');pick('style','style');render();
 const start=new Date(2027,1,8),cEl=document.getElementById('count');
 function tick(){const ms=start-new Date();if(ms<=0){cEl.textContent='رمضان مبارك 🌙';return;}
 const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
-cEl.innerHTML='<div class="t"><div><b>'+d+'</b><span>يوم</span></div><div><b>'+h+'</b><span>ساعة</span></div><div><b>'+m+'</b><span>دقيقة</span></div><div><b>'+s+'</b><span>ثانية</span></div></div>على رمضان (حسب الرؤية)';}
+cEl.innerHTML='<div class="h">⏳ لم يتبقَّ على رمضان إلا</div><div class="t"><div><b>'+d+'</b><span>يوم</span></div><div><b>'+h+'</b><span>ساعة</span></div><div><b>'+m+'</b><span>دقيقة</span></div><div><b>'+s+'</b><span>ثانية</span></div></div><span style="font-size:13px">(حسب الرؤية)</span>';}
 tick();setInterval(tick,1000);
 const gal=document.getElementById('gal');
 const step=d=>gal.scrollBy({left:d*(gal.firstElementChild.offsetWidth+18),behavior:'smooth'});
